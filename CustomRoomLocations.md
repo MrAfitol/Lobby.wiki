@@ -1,10 +1,16 @@
+## Description
+This option is used to create your own lobby, for example in rooms that are always in **different positions**.
+
+## Explanation
 `room_name_type` - RoomName type, list of room name [here](https://github.com/MrAfitol/Lobby/wiki/RoomName-List).
 
-`offset_X` - position x in room.
+`offset_x` - position x in room.
 
 `offset_y` - position y in room.
 
 `offset_z` - position z in room.
+
+`offset` - 0,0,0 = center of room.
 
 `rotation_x` - rotation x in room.
 
