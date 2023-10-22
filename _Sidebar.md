@@ -1,0 +1,6 @@
+* [Home](https://github.com/MrAfitol/Lobby/wiki)
+* Exemple
+  * [CustomLocations](https://github.com/MrAfitol/Lobby/wiki/CustomLocations)
+  * [CustomRoomLocations](https://github.com/MrAfitol/Lobby/wiki/CustomRoomLocations)
+* Types
+  * [RoomName List](https://github.com/MrAfitol/Lobby/wiki/RoomName-List)
