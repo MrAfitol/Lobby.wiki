@@ -1,4 +1,4 @@
-**Room list**
+**RoomName list**
 ```
 Unnamed,
 LczClassDSpawn,
