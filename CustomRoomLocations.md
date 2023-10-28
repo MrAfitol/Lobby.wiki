@@ -2,7 +2,7 @@
 This parameter is used to create your own lobby, for example in rooms that are always in **different positions**.
 
 ## Explanation
-`room_name_type` - RoomName type, list of room name [here](https://github.com/MrAfitol/Lobby/wiki/RoomName-List).
+`room_name_type` - RoomName type, list of room name [here](https://github.com/MrAfitol/Lobby/wiki/RoomName).
 
 `offset_x` - position x in room.
 
