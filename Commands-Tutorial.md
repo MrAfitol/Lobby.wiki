@@ -7,9 +7,9 @@
 
 `lobby addloc room/static` - Add a new lobby location.
 
-`lobby addloc room` -
+`lobby addloc room` - Add a new lobby location in the place and room where the player is located.
 
-`lobby addloc static` - 
+`lobby addloc static` - Add a new lobby location on the place where the player is located. (Use for places that will not change their position, for example, outside)
 
 ## Removeloc
 
