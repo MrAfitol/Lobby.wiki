@@ -5,4 +5,5 @@
   * [CustomRoomLocations](https://github.com/MrAfitol/Lobby/wiki/CustomRoomLocations)
 * Types
   * [RoomName](https://github.com/MrAfitol/Lobby/wiki/RoomName)
+  * [More room names](https://github.com/MrAfitol/Lobby/wiki/More-room-names)
   * [LobbyLocationType](https://github.com/MrAfitol/Lobby/wiki/LobbyLocationType)
